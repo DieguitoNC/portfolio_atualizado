@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diego Catalan · Portfólio</title>
+<meta name="description" content="Portfólio de Diego Catalan: Marketing Analytics, Inteligência de Mercado, Category e Pricing. Estudos de caso com dados de varejo (NielsenIQ e Scanntech), estatística, Python e IA.">
+<meta name="author" content="Diego Nicodemo Catalan">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diego Catalan · Portfólio">
+<meta property="og:description" content="Transformo dados de mercado em decisões de negócio. Marketing Analytics, Inteligência de Mercado, Category e Pricing.">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#0F5C4A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F5C4A'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%23fff' text-anchor='middle'%3EDC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F5F6F3; --surface:#FFFFFF; --ink:#16231F; --muted:#56635E; --line:#D9DED9;
+  --accent:#0F5C4A; --accent-soft:#E3EFEA; --amber:#B7791F; --amber-soft:#F6EAD5;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"IBM Plex Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#101815; --surface:#17211D; --ink:#E6ECE8; --muted:#9AA8A2; --line:#2A3833;
+    --accent:#5FC3A5; --accent-soft:#1B332B; --amber:#E0A94F; --amber-soft:#35291A;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#101815; --surface:#17211D; --ink:#E6ECE8; --muted:#9AA8A2; --line:#2A3833;
+  --accent:#5FC3A5; --accent-soft:#1B332B; --amber:#E0A94F; --amber-soft:#35291A;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:20px;padding-block:0 64px}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
+.label{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--mono)}
+
+/* top */
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:22px;border-bottom:1px solid var(--line)}
+.top nav{display:flex;gap:18px;flex-wrap:wrap}
+.top nav a{color:var(--muted);text-decoration:none;font-size:14px}
+.top nav a:hover{color:var(--ink)}
+
+/* hero */
+.hero{padding-block:56px 40px;display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(40px,7vw,76px);font-weight:800;letter-spacing:-.02em}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:19px;max-width:58ch;color:var(--muted);margin:20px 0 0}
+.hero p.lead strong{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tag{font-family:var(--mono);font-size:12px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--surface)}
+
+/* shelf tag: price-label styled card */
+.shelf{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px 20px;position:relative}
+.shelf::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:repeating-linear-gradient(var(--ink) 0 2px,transparent 2px 5px);opacity:.18;border-radius:6px 0 0 6px}
+.shelf dl{margin:10px 0 0;display:grid;gap:10px}
+.shelf dt{font-size:13px;color:var(--muted)}
+.shelf dd{margin:0;font-family:var(--mono);font-size:15px}
+
+/* kpis */
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.kpi{padding:20px 18px;border-right:1px solid var(--line)}
+.kpi:last-child{border-right:0}
+.kpi b{display:block;font-family:var(--display);font-size:clamp(26px,3.4vw,38px);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.kpi span{font-size:14px;color:var(--muted);display:block;margin-top:4px;line-height:1.4}
+.kpi small{font-family:var(--mono);font-size:11px;color:var(--muted);display:block;margin-top:8px;letter-spacing:.04em}
+
+section{padding-top:72px}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.sec-head h2{font-size:clamp(28px,4vw,40px);font-weight:700}
+.sec-head p{margin:0;color:var(--muted);max-width:48ch}
+
+/* cases */
+.case{display:grid;grid-template-columns:220px 1fr;gap:32px;padding-block:32px;border-top:1px solid var(--line)}
+.case>div{min-width:0}
+.case aside{display:flex;flex-direction:column;gap:10px}
+.case .org{font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--mono);font-size:11.5px;padding:3px 8px;border-radius:4px;background:var(--accent-soft);color:var(--accent)}
+.case h3{font-size:clamp(22px,2.8vw,28px);font-weight:700;margin-bottom:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:6px}
+.steps div h4{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 6px;font-weight:500}
+.steps div p{margin:0;font-size:15px}
+.result{margin-top:20px;background:var(--amber-soft);border-radius:6px;padding:14px 16px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.result b{font-family:var(--display);font-size:22px;color:var(--amber);font-variant-numeric:tabular-nums}
+.result span{font-size:15px;flex:1;min-width:220px}
+
+.finding{margin-top:20px;border-left:3px solid var(--accent);padding:2px 0 2px 16px}
+.finding p{margin:6px 0 0;font-size:15.5px;max-width:65ch}
+.finding strong{color:var(--accent)}
+.next{margin:16px 0 0;font-size:15px;color:var(--muted);max-width:68ch;padding-top:14px;border-top:1px dashed var(--line)}
+.next .label{display:block;margin-bottom:4px}
+
+/* price index figure */
+.fig{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px 18px 10px}
+.fig-scroll{overflow-x:auto}
+.fig svg{display:block;width:100%;min-width:520px;height:auto}
+.fig figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.fig text{font-family:var(--mono);font-size:12px;fill:var(--muted)}
+.fig .t-strong{fill:var(--ink);font-weight:500}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(2,1fr);column-gap:32px;row-gap:0;border-top:2px solid var(--ink)}
+.skill{padding:20px 20px 20px 0;border-bottom:1px solid var(--line)}
+.skill h3{font-size:18px;margin-bottom:10px}
+.skill ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.skill li{display:flex;justify-content:space-between;gap:12px;font-size:15px}
+.lvl{font-family:var(--mono);font-size:12px;color:var(--muted);text-align:right}
+
+/* timeline */
+.tl{display:grid;gap:0}
+.tl-row{display:grid;grid-template-columns:160px 1fr;gap:24px;padding-block:18px;border-top:1px solid var(--line)}
+.tl-row .when{font-family:var(--mono);font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tl-row b{font-weight:600}
+.tl-row p{margin:4px 0 0;color:var(--muted);font-size:15px}
+
+/* contact */
+.contact{margin-top:72px;background:var(--ink);color:var(--bg);border-radius:8px;padding:36px 28px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+.contact h2{font-size:clamp(26px,3.6vw,36px);color:var(--bg)}
+.contact p{color:var(--bg);opacity:.75;margin:10px 0 0}
+.c-list{display:grid;gap:10px}
+.c-item{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid color-mix(in srgb,var(--bg) 25%,transparent);border-radius:6px;padding:10px 12px}
+.c-item span{font-family:var(--mono);font-size:14px;user-select:all;overflow-wrap:anywhere}
+.c-item a{color:var(--bg)}
+.c-item button{font-family:var(--mono);font-size:12px;background:transparent;color:var(--bg);border:1px solid color-mix(in srgb,var(--bg) 40%,transparent);border-radius:4px;padding:4px 10px;cursor:pointer;flex-shrink:0}
+.c-item button:hover{background:color-mix(in srgb,var(--bg) 12%,transparent)}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;padding-block:40px 32px}
+  .kpis{grid-template-columns:1fr}
+  .kpi{border-right:0;border-bottom:1px solid var(--line)}
+  .kpi:last-child{border-bottom:0}
+  .case{grid-template-columns:1fr;gap:16px}
+  .steps{grid-template-columns:1fr;gap:14px}
+  .skills{grid-template-columns:1fr}
+  .tl-row{grid-template-columns:1fr;gap:4px}
+  .contact{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero h1{animation:rise .6s ease-out both}
+  @keyframes rise{from{transform:translateY(8px)}to{transform:none}}
+}
+
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 14px;font-weight:500}
+.case .summary{margin:0 0 16px;font-size:16.5px;color:var(--muted);max-width:66ch}
+.status{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:4px;border:1px solid var(--line);color:var(--muted);align-self:flex-start}
+.status.ok{border-color:var(--accent);color:var(--accent)}
+.status.est{border-color:var(--amber);color:var(--amber)}
+details.more{margin-top:18px;border-top:1px dashed var(--line);padding-top:12px}
+details.more summary{cursor:pointer;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);list-style:none;display:inline-flex;align-items:center;gap:8px}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::before{content:"+";font-size:15px;line-height:1;width:12px}
+details.more[open] summary::before{content:"−"}
+details.more .finding:first-of-type{margin-top:12px}
+.learn{margin-top:20px;background:var(--accent-soft);border-radius:6px;padding:14px 16px}
+.learn p{margin:6px 0 0;font-size:15px;max-width:68ch}
+.others{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:8px}
+.other{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.other h3{font-size:18px}
+.other p{margin:0;font-size:14.5px;color:var(--muted)}
+.other b{font-family:var(--display);font-size:20px;color:var(--amber);font-variant-numeric:tabular-nums;margin-top:auto}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.about p{margin:0;font-size:16.5px;max-width:62ch}
+.about ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.about li{border-top:1px solid var(--line);padding-top:10px;font-size:15px}
+.about li b{display:block;font-weight:600}
+@media (max-width:820px){
+  .others{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr}
+}
+
+html{-webkit-text-size-adjust:100%}
+body{margin:0}
+[hidden]{display:none!important}
+img{max-width:100%}
+.top-r{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lang{font-family:var(--mono);font-size:12px;letter-spacing:.06em;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.lang:hover{border-color:var(--accent);color:var(--accent)}
+.lang span{color:var(--muted)}
+.cv-link{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-family:var(--mono);font-size:13px;font-weight:500;color:var(--surface);background:var(--accent);border-radius:6px;padding:10px 16px;text-decoration:none}
+.cv-link:hover{filter:brightness(1.1)}
+.c-item a.cv{font-family:var(--mono);font-size:14px}
+
+/* anonymized mockups */
+.mock{margin:22px 0 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface)}
+.mock-bar{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--bg);font-family:var(--mono);font-size:11px;color:var(--muted)}
+.mock-bar i{width:8px;height:8px;border-radius:50%;background:var(--line);display:inline-block}
+.mock-bar .dots{display:flex;gap:5px}
+.mock-tag{margin-left:auto;color:var(--amber);letter-spacing:.04em;text-transform:uppercase}
+.mock-body{padding:16px;display:grid;grid-template-columns:1.35fr 1fr;gap:18px}
+.mock-body h5{margin:0 0 8px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.scroll{overflow-x:auto}
+table.heat{border-collapse:separate;border-spacing:3px;font-family:var(--mono);font-size:12px;font-variant-numeric:tabular-nums;min-width:360px;width:100%}
+table.heat th{font-weight:500;color:var(--muted);font-size:10.5px;text-align:center;padding:2px 4px}
+table.heat th.row{text-align:left;color:var(--ink);white-space:nowrap}
+table.heat th.row small{display:block;color:var(--muted);font-size:10px}
+table.heat td{text-align:center;padding:6px 4px;border-radius:3px;background:color-mix(in srgb,var(--accent) var(--p),var(--surface));color:var(--ink)}
+table.heat td.hi{color:var(--surface)}
+table.heat td.avg{background:transparent;font-weight:500;border-left:1px solid var(--line);border-radius:0}
+table.heat td.flag{outline:2px solid var(--amber);outline-offset:-2px}
+.rank{display:grid;gap:7px}
+.rank div{display:grid;grid-template-columns:62px 1fr 30px;gap:8px;align-items:center;font-family:var(--mono);font-size:11.5px;font-variant-numeric:tabular-nums}
+.rank .bar{height:12px;border-radius:2px;background:var(--line);position:relative}
+.rank .bar b{position:absolute;inset:0 auto 0 0;border-radius:2px;background:var(--muted);opacity:.55}
+.rank .brand .bar b{background:var(--accent);opacity:1}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-top:8px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.note{margin-top:14px;border-left:3px solid var(--amber);padding:6px 0 6px 12px;font-size:13.5px}
+.note b{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--amber);font-weight:500;margin-bottom:2px}
+
+.slide{padding:20px 20px 14px;display:grid;gap:14px}
+.slide h5{margin:0;font-family:var(--display);font-size:20px;font-weight:700;color:var(--ink);text-wrap:balance}
+.slide .sub{margin:-8px 0 0;font-size:13px;color:var(--muted)}
+.slide-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:start}
+table.matrix{border-collapse:separate;border-spacing:4px;width:100%;min-width:320px;font-family:var(--mono);font-size:11.5px}
+table.matrix th{font-weight:500;color:var(--muted);font-size:10.5px;padding:2px 4px;text-align:center}
+table.matrix th.row{text-align:left;color:var(--ink)}
+table.matrix td{text-align:center;padding:9px 4px;border-radius:3px}
+.f1{background:var(--accent);color:var(--surface)}
+.f2{background:var(--amber-soft);color:var(--ink);box-shadow:inset 0 0 0 1px var(--amber)}
+.f0{background:var(--bg);color:var(--muted)}
+.takeaways{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:13.5px}
+.takeaways li{border-top:1px solid var(--line);padding-top:8px}
+.takeaways b{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.slide-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:10.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
+.mock figcaption,.mock-cap{font-size:13px;color:var(--muted);margin-top:8px}
+@media (max-width:820px){
+  .mock-body,.slide-grid{grid-template-columns:1fr}
+}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0 0 18px;padding:10px 0;border-block:1px solid var(--line)}
+.facts div{display:grid;gap:2px}
+.facts dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.facts dd{margin:0;font-size:14.5px;font-weight:500}
+
+</style>
+</head>
+<body>
+<div class="wrap" data-lang="pt" lang="pt-BR">
+  <header class="top">
+    <span class="label">Diego Nicodemo Catalan · São Paulo</span>
+    <div class="top-r">
+      <nav aria-label="Seções">
+        <a href="#sobre">Sobre</a>
+        <a href="#casos">Casos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button type="button" class="lang" id="lang-to-en" data-set-lang="en" aria-label="Switch to English">EN <span>/ PT</span></button>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div>
+      <p class="eyebrow">Marketing Analytics · Inteligência de Mercado · Category &amp; Pricing</p>
+      <h1>Transformo dados de mercado em <span>decisões de negócio</span>.</h1>
+      <p class="lead">Formado em Marketing pela <strong>USP</strong>, uso dados de varejo (<strong>NielsenIQ</strong> e <strong>Scanntech</strong>), estatística, Python e IA para responder perguntas de preço, distribuição, sortimento e lançamento de produtos, e para apresentar as respostas à diretoria.</p>
+      <div class="tags">
+        <span class="tag">Market share</span><span class="tag">Distribuição ponderada</span><span class="tag">Pricing</span><span class="tag">Sortimento</span><span class="tag">Pesquisa de mercado</span><span class="tag">IA aplicada</span>
+      </div>
+      <a class="cv-link" href="curriculo-diego-catalan.pdf" target="_blank" rel="noopener">Currículo em PDF ↗</a>
+    </div>
+    <div class="shelf" aria-label="Resumo">
+      <span class="label">Ficha rápida</span>
+      <dl>
+        <div><dt>Hoje</dt><dd>Analista de Produtos e Mercado · Orfeu Cafés Especiais</dd></div>
+        <div><dt>Antes</dt><dd>Customer Success &amp; Analytics · NielsenIQ</dd></div>
+        <div><dt>Stack</dt><dd>Excel · Power BI · Tableau · Python · SQL · SPSS · Claude (IA)</dd></div>
+        <div><dt>Idiomas</dt><dd>Português · Inglês avançado</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="kpis" role="list">
+    <div class="kpi" role="listitem"><b>+62%</b><span>do faturamento em oportunidade dimensionada para a diretoria no café premium</span><small>ORFEU · ESTUDO 2026 · ESTIMADO</small></div>
+    <div class="kpi" role="listitem"><b>5 h → 10 min</b><span>por rodada para consolidar a degustação, com dashboard criado com IA</span><small>ORFEU · 2026 · CONFIRMADO</small></div>
+    <div class="kpi" role="listitem"><b>Top 3</b><span>posição da Orfeu em café em grãos no varejo moderno do Brasil</span><small>ORFEU · 2025–26</small></div>
+  </div>
+
+  <section id="sobre">
+    <div class="sec-head"><h2>Sobre mim</h2></div>
+    <div class="about">
+      <p>Comecei no marketing e fui para os dados pelo caminho do varejo. Na NielsenIQ, atendia varejistas e traduzia bases de mercado em recomendações de sortimento e preço. Na Orfeu, faço a ponte entre os dados e quem decide: diretoria, trade marketing, time comercial, baristas e torrefação. Gosto de problemas em que a análise precisa virar uma decisão e de ajustar a mensagem para cada público.</p>
+      <ul>
+        <li><b>Storytelling com dados</b>Estudo de 70 slides reconstruído em 20 para a diretoria, com versão detalhada para o comercial.</li>
+        <li><b>Trabalho com várias áreas</b>Projetos conduzidos com CEO, diretor de trade, design, baristas e torrefação.</li>
+        <li><b>IA no dia a dia</b>Dashboards e materiais construídos com IA generativa para ganhar tempo e escala.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="casos">
+    <div class="sec-head">
+      <h2>Estudos de caso</h2>
+      <p>Pergunta de negócio, método e o que mudou. Os números da Orfeu aparecem em percentual, e as telas são ilustrações com dados fictícios, por confidencialidade.</p>
+    </div>
+
+    <article class="case">
+      <aside>
+        <span class="label">Orfeu · 2026</span>
+        <span class="org">Estudo para a diretoria</span>
+        <span class="status est">Estimado</span>
+        <div class="chips"><span class="chip">NielsenIQ</span><span class="chip">Distribuição ponderada</span><span class="chip">Giro</span><span class="chip">Pricing</span><span class="chip">Claude (IA)</span></div>
+      </aside>
+      <div>
+        <h3>Onde crescer no café premium?</h3>
+        <p class="summary">Estudo semestral que dimensionou o potencial da marca por segmento e região e definiu onde o trade deve concentrar esforço.</p>
+        <dl class="facts">
+          <div><dt>Meu papel</dt><dd>Autor único, do tratamento dos dados às conclusões</dd></div>
+          <div><dt>Duração</dt><dd>2 a 3 meses</dd></div>
+          <div><dt>Público</dt><dd>Diretoria e diretor de trade</dd></div>
+        </dl>
+        <div class="steps">
+          <div><h4>Pergunta</h4><p>Por que a marca cresce em faturamento mas perde em volume, e em quais regiões e segmentos está o maior potencial?</p></div>
+          <div><h4>Método</h4><p>Categoria aberta em torrado e moído, grãos e cápsulas. O share da melhor região de cada segmento foi replicado nas demais, limitado pela distribuição ponderada (DP) da marca. Também medi o custo da queda de giro.</p></div>
+          <div><h4>Decisão</h4><p>Com o diretor de trade, separamos onde o impacto vem de trade marketing (regiões de DP alta) e onde depende de planejamento comercial (DP baixa). A diretoria também aprovou um novo estudo de pricing, ainda a iniciar.</p></div>
+        </div>
+        <figure class="fig" style="margin-inline:0">
+          <div class="fig-scroll">
+          <svg viewBox="0 0 640 270" role="img" aria-label="Oportunidade em índice, com o faturamento do período igual a 100: fase 1 soma 18, fase 2 soma 44, potencial total 162, e a recuperação de giro soma mais 13 à parte">
+            <line x1="40" y1="220" x2="620" y2="220" stroke="var(--line)" stroke-width="1"/>
+            <rect x="60" y="114.4" width="80" height="105.6" fill="var(--ink)" fill-opacity="0.16"/>
+            <rect x="176" y="95.4" width="80" height="19" fill="var(--accent)" fill-opacity="0.6"/>
+            <rect x="292" y="49" width="80" height="46.4" fill="var(--accent)"/>
+            <rect x="408" y="49" width="80" height="171" fill="var(--ink)" fill-opacity="0.34"/>
+            <rect x="524" y="35.3" width="80" height="13.7" fill="var(--amber)"/>
+            <line x1="140" y1="114.4" x2="176" y2="114.4" stroke="var(--muted)" stroke-dasharray="3 3"/>
+            <line x1="256" y1="95.4" x2="292" y2="95.4" stroke="var(--muted)" stroke-dasharray="3 3"/>
+            <line x1="372" y1="49" x2="408" y2="49" stroke="var(--muted)" stroke-dasharray="3 3"/>
+            <line x1="488" y1="49" x2="524" y2="49" stroke="var(--muted)" stroke-dasharray="3 3"/>
+            <text x="100" y="107" text-anchor="middle" class="t-strong">100</text>
+            <text x="216" y="88" text-anchor="middle" class="t-strong">+18</text>
+            <text x="332" y="42" text-anchor="middle" class="t-strong">+44</text>
+            <text x="448" y="42" text-anchor="middle" class="t-strong">162</text>
+            <text x="564" y="28" text-anchor="middle" style="fill:var(--amber);font-weight:500">+13</text>
+            <text text-anchor="middle"><tspan x="100" y="240">Base</tspan><tspan x="100" y="256">período</tspan></text>
+            <text text-anchor="middle"><tspan x="216" y="240">Fase 1</tspan><tspan x="216" y="256">DP alta</tspan></text>
+            <text text-anchor="middle"><tspan x="332" y="240">Fase 2</tspan><tspan x="332" y="256">DP baixa</tspan></text>
+            <text text-anchor="middle"><tspan x="448" y="240">Potencial</tspan><tspan x="448" y="256">share + DP</tspan></text>
+            <text text-anchor="middle"><tspan x="564" y="240">Giro</tspan><tspan x="564" y="256">à parte</tspan></text>
+          </svg>
+          </div>
+          <figcaption>Oportunidade em índice (faturamento de jan–set/2026 = 100). Fase 1: regiões onde a marca já tem boa distribuição, via trade e PDV. Fase 2: regiões de distribuição baixa, via investimento comercial. Estimativas.</figcaption>
+        </figure>
+        <div class="result"><b>+62% · +13%</b><span>Potencial estimado sobre o faturamento do período em share e distribuição, mais a recuperação do giro médio.</span></div>
+        <figure class="mock" style="margin-inline:0">
+          <div class="mock-bar"><span class="dots"><i></i><i></i><i></i></span><span>estudo café premium · versão diretoria</span><span class="mock-tag">Ilustração · dados fictícios</span></div>
+          <div class="slide">
+            <h5>Onde crescer: oportunidade por área e segmento</h5>
+            <p class="sub">Fase definida pela distribuição ponderada (DP) da marca em cada área.</p>
+            <div class="slide-grid">
+              <div>
+                <div class="scroll"><table class="matrix"><thead><tr><th></th><th scope="col">Torrado e moído</th><th scope="col">Grãos</th><th scope="col">Cápsulas</th></tr></thead><tbody><tr><th class="row" scope="row">Área 1</th><td class="f1">Fase 1</td><td class="f1">Fase 1</td><td class="f2">Fase 2</td></tr><tr><th class="row" scope="row">Área 2</th><td class="f1">Fase 1</td><td class="f2">Fase 2</td><td class="f0">—</td></tr><tr><th class="row" scope="row">Área 3</th><td class="f2">Fase 2</td><td class="f1">Fase 1</td><td class="f2">Fase 2</td></tr><tr><th class="row" scope="row">Área 4</th><td class="f2">Fase 2</td><td class="f2">Fase 2</td><td class="f0">—</td></tr><tr><th class="row" scope="row">Área 5</th><td class="f1">Fase 1</td><td class="f0">—</td><td class="f2">Fase 2</td></tr><tr><th class="row" scope="row">Área 6</th><td class="f0">—</td><td class="f2">Fase 2</td><td class="f2">Fase 2</td></tr></tbody></table></div>
+                <div class="legend"><span><i class="f1"></i>Fase 1 · DP alta: trade e PDV</span><span><i class="f2"></i>Fase 2 · DP baixa: investimento comercial</span><span><i class="f0" style="box-shadow:inset 0 0 0 1px var(--line)"></i>Manter</span></div>
+              </div>
+              <ul class="takeaways"><li><b>Fase 1</b>Ações de trade marketing, material de PDV e merchandising onde a marca já está presente.</li><li><b>Fase 2</b>Planejamento comercial: ganho de distribuição com equipe de vendas e novos cadastros.</li><li><b>Preço</b>Novo estudo de pricing aprovado para recuperar volume sem perder margem, ainda a iniciar.</li></ul>
+            </div>
+            <div class="slide-foot"><span>Slide 6 de 20</span><span>Versão para a diretoria</span></div>
+          </div>
+        </figure>
+        <p class="mock-cap">Reprodução de um slide do estudo, com áreas e alocação fictícias. O raciocínio (fase pela distribuição de cada área) é o do material real.</p>
+        <details class="more">
+          <summary>Achado e aprendizado</summary>
+          <div class="finding">
+            <span class="label">Achado principal</span>
+            <p>De janeiro a setembro de 2026 o mercado premium cresceu cerca de 30% em faturamento. A marca acompanhou, mas <strong>principalmente por repasse de preço</strong>: o volume em unidades cresceu abaixo do mercado, e a entrada em lojas novas aumentou a distribuição enquanto derrubava o giro médio.</p>
+          </div>
+          <div class="learn">
+            <span class="label">Aprendizado</span>
+            <p>A primeira versão tinha 70 a 80 slides e quase 2 horas de apresentação, e o CEO pediu para refazer. Reconstruí o material com apoio de IA em 20 slides estratégicos para a diretoria e mantive uma versão detalhada para o time comercial. Aprendi a adaptar a profundidade da informação a cada público.</p>
+          </div>
+        </details>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <span class="label">Orfeu · 2026</span>
+        <span class="org">Pesquisa de produto</span>
+        <span class="status ok">Confirmado</span>
+        <div class="chips"><span class="chip">Excel</span><span class="chip">Claude (IA)</span><span class="chip">Dashboard</span><span class="chip">Pesquisa</span></div>
+      </aside>
+      <div>
+        <h3>Degustação comparativa com dashboard criado com IA</h3>
+        <p class="summary">Programa com o time de baristas para medir, de forma quantitativa, como os cafés da marca se saem frente à concorrência.</p>
+        <dl class="facts">
+          <div><dt>Meu papel</dt><dd>Desenho da avaliação e criação do dashboard</dd></div>
+          <div><dt>Escala</dt><dd>4 rodadas · 5 a 7 avaliadores cada</dd></div>
+          <div><dt>Desde</dt><dd>Setembro de 2026</dd></div>
+        </dl>
+        <div class="steps">
+          <div><h4>Problema</h4><p>As avaliações eram anotadas à mão ou em Excel, e transformar cada rodada em apresentação levava cerca de 5 horas.</p></div>
+          <div><h4>Solução</h4><p>Rodadas com 6 cafés (marca e concorrência) e um dashboard desenvolvido com IA: cada participante avalia pelo link, com observação e foto, e o painel compara os cafés e gera o resumo do dia.</p></div>
+          <div><h4>Decisão</h4><p>Dois ajustes no produto: uma moagem mais grossa, que já está sendo implementada, e uma torra mais clara, em avaliação com a torrefação.</p></div>
+        </div>
+        <div class="result"><b>5 h → 10 min</b><span>por rodada para consolidar e apresentar. Em 4 rodadas, cerca de 19 horas economizadas e 2 ajustes de produto identificados.</span></div>
+        <figure class="mock" style="margin-inline:0">
+          <div class="mock-bar"><span class="dots"><i></i><i></i><i></i></span><span>degustacao · rodada 4</span><span class="mock-tag">Ilustração · dados fictícios</span></div>
+          <div class="mock-body">
+            <div>
+              <h5>Notas médias por atributo (0–10)</h5>
+              <div class="scroll"><table class="heat"><thead><tr><th></th><th scope="col">Aroma</th><th scope="col">Acidez</th><th scope="col">Corpo</th><th scope="col">Doçura</th><th scope="col">Final.</th><th scope="col">Média</th></tr></thead><tbody><tr><th class="row" scope="row">Café A<small>marca</small></th><td class="hi" style="--p:74%">8,4</td><td class="hi" style="--p:55%">7,9</td><td class="hi" style="--p:63%">8,1</td><td class="hi" style="--p:82%">8,6</td><td class="hi" style="--p:59%">8,0</td><td class="avg">8,2</td></tr><tr><th class="row" scope="row">Café B<small>concorrente</small></th><td class="hi" style="--p:59%">8,0</td><td class="hi" style="--p:70%">8,3</td><td style="--p:43%">7,6</td><td class="hi" style="--p:55%">7,9</td><td style="--p:51%">7,8</td><td class="avg">7,9</td></tr><tr><th class="row" scope="row">Café C<small>marca</small></th><td style="--p:43%">7,6</td><td style="--p:27%">7,2</td><td class="hi" style="--p:70%">8,3</td><td style="--p:51%">7,8</td><td class="flag" style="--p:16%">6,9</td><td class="avg">7,6</td></tr><tr><th class="row" scope="row">Café D<small>concorrente</small></th><td class="hi" style="--p:55%">7,9</td><td style="--p:35%">7,4</td><td style="--p:47%">7,7</td><td style="--p:39%">7,5</td><td style="--p:43%">7,6</td><td class="avg">7,6</td></tr><tr><th class="row" scope="row">Café E<small>concorrente</small></th><td style="--p:23%">7,1</td><td style="--p:43%">7,6</td><td style="--p:12%">6,8</td><td style="--p:20%">7,0</td><td style="--p:27%">7,2</td><td class="avg">7,1</td></tr><tr><th class="row" scope="row">Café F<small>marca</small></th><td style="--p:35%">7,4</td><td style="--p:12%">6,8</td><td style="--p:39%">7,5</td><td style="--p:31%">7,3</td><td style="--p:23%">7,1</td><td class="avg">7,2</td></tr></tbody></table></div>
+            </div>
+            <div>
+              <h5>Ranking da rodada</h5>
+              <div class="rank"><div class="brand"><span>Café A</span><span class="bar"><b style="width:73%"></b></span><span>8,2</span></div><div class=""><span>Café B</span><span class="bar"><b style="width:63%"></b></span><span>7,9</span></div><div class=""><span>Café D</span><span class="bar"><b style="width:53%"></b></span><span>7,6</span></div><div class="brand"><span>Café C</span><span class="bar"><b style="width:53%"></b></span><span>7,6</span></div><div class="brand"><span>Café F</span><span class="bar"><b style="width:40%"></b></span><span>7,2</span></div><div class=""><span>Café E</span><span class="bar"><b style="width:37%"></b></span><span>7,1</span></div></div>
+              <div class="legend"><span><i style="background:var(--accent)"></i>Marca</span><span><i style="background:var(--muted);opacity:.55"></i>Concorrência</span></div>
+              <div class="note"><b>Resumo do dia</b>Café C: finalização abaixo do resto da rodada, apesar do bom corpo. Sugestão: revisar o perfil de torra.</div>
+            </div>
+          </div>
+        </figure>
+        <p class="mock-cap">Reprodução do dashboard com cafés e notas fictícias. A estrutura (atributos, ranking e resumo automático) é a da ferramenta real.</p>
+        <details class="more">
+          <summary>Aprendizado</summary>
+          <div class="learn">
+            <span class="label">Aprendizado</span>
+            <p>Como eu já dominava a lógica no Excel e sabia o que queria ver, consegui traduzir cada informação para a IA e chegar a uma ferramenta usada de verdade. Se começasse de novo, definiria primeiro com o time exatamente o que medir. As mudanças de escopo no meio do caminho geraram retrabalho.</p>
+          </div>
+        </details>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <span class="label">Orfeu · 2025</span>
+        <span class="org">Market share e preço</span>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Tableau</span><span class="chip">Correlação</span><span class="chip">Índice de preço</span><span class="chip">Scanntech</span></div>
+      </aside>
+      <div>
+        <h3>O que move o market share de café em grãos?</h3>
+        <p class="summary">Análise de drivers de share no nível de SKU e reposicionamento de preço por faixas de índice.</p>
+        <dl class="facts">
+          <div><dt>Meu papel</dt><dd>Autor único, com revisão dos gestores</dd></div>
+          <div><dt>Períodos</dt><dd>Acumulado do ano e mensal ou trimestral</dd></div>
+          <div><dt>Detalhe</dt><dd>Marca e SKU, da Orfeu e da concorrência</dd></div>
+        </dl>
+        <div class="steps">
+          <div><h4>Pergunta</h4><p>Entre preço, distribuição, mix e giro, qual variável mais explica o share, e em qual região crescer?</p></div>
+          <div><h4>Método</h4><p>Base Scanntech e NielsenIQ tratada por marca e SKU. O acumulado do ano mostra a tendência, e o recorte mensal ou trimestral mostra o momento atual. Correlação de cada variável com o share e preço classificado por índice (Low &lt;90, Mid 90–110, High &gt;110).</p></div>
+          <div><h4>Decisão</h4><p>Expansão de mix na região de maior potencial: o time comercial passou a cadastrar o café em grãos de 250 g nas lojas que ainda não tinham o item. Para os itens mais caros, teto de índice 120, definido com o comercial.</p></div>
+        </div>
+        <figure class="fig" style="margin-inline:0">
+          <div class="fig-scroll">
+          <svg viewBox="0 0 640 130" role="img" aria-label="Escala de índice de preço: Low abaixo de 90, Mid de 90 a 110, High acima de 110, média do mercado em 100 e teto do ajuste em 120">
+            <rect x="20" y="40" width="225" height="34" fill="var(--accent-soft)"/>
+            <rect x="245" y="40" width="150" height="34" fill="var(--line)"/>
+            <rect x="395" y="40" width="75" height="34" fill="var(--amber-soft)"/>
+            <rect x="470" y="40" width="150" height="34" fill="var(--amber)" fill-opacity="0.28"/>
+            <text x="132" y="62" text-anchor="middle" class="t-strong">LOW</text>
+            <text x="283" y="62" text-anchor="middle" class="t-strong">MID</text>
+            <text x="432" y="62" text-anchor="middle" class="t-strong">HIGH</text>
+            <text x="545" y="62" text-anchor="middle" class="t-strong">acima do teto</text>
+            <line x1="320" y1="30" x2="320" y2="84" stroke="var(--ink)" stroke-width="1.5"/>
+            <text x="320" y="22" text-anchor="middle">média do mercado = 100</text>
+            <line x1="470" y1="30" x2="470" y2="84" stroke="var(--amber)" stroke-width="2" stroke-dasharray="4 3"/>
+            <text x="476" y="22" style="fill:var(--amber)">teto do ajuste = 120</text>
+            <text x="20" y="104">índice →</text>
+            <text x="245" y="104" text-anchor="middle">90</text>
+            <text x="320" y="104" text-anchor="middle">100</text>
+            <text x="395" y="104" text-anchor="middle">110</text>
+            <text x="470" y="104" text-anchor="middle">120</text>
+          </svg>
+          </div>
+          <figcaption>Faixas de índice de preço usadas na análise, em escala. Os itens "acima do teto" foram reposicionados.</figcaption>
+        </figure>
+        <div class="result"><b>Oportunidade relevante</b><span>A oportunidade mensal estimada na região priorizada era bem representativa frente ao faturamento da marca ali, e a expansão de mix já está em andamento.</span></div>
+        <details class="more">
+          <summary>Achado e próximo passo</summary>
+          <div class="finding">
+            <span class="label">Achado principal</span>
+            <p><strong>Distribuição numérica</strong> foi a variável com a correlação mais forte com o share, à frente de preço, mix e giro. Na categoria, estar na gôndola explicava mais do que o preço cobrado. Abrir por SKU também mostra o que a média esconde: no formato de 1 kg, por exemplo, só o blend regular tinha saída.</p>
+          </div>
+          <p class="next"><span class="label">Próximo passo</span> Correlação mostra associação, não causa. A expansão do grão de 250 g cria um teste natural: comparar o share das lojas que receberam o item com lojas semelhantes que ainda não receberam.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <span class="label">Orfeu · 2026</span>
+        <span class="org">Portfólio de produtos</span>
+        <span class="status ok">Medido · preliminar</span>
+        <div class="chips"><span class="chip">Scanntech</span><span class="chip">NielsenIQ</span><span class="chip">Notas fiscais</span><span class="chip">Canibalização</span></div>
+      </aside>
+      <div>
+        <h3>Lançamentos guiados por dados de mercado</h3>
+        <p class="summary">Novos formatos a partir de lacunas de gramatura e tipo de produto na concorrência, e a medição de quanto deles foi venda nova de verdade.</p>
+        <dl class="facts">
+          <div><dt>Lançados</dt><dd>4 cafés em grão de 500 g e 1 kg, além do drip avulso</dd></div>
+          <div><dt>Início das vendas</dt><dd>Abril e fim de agosto de 2026</dd></div>
+          <div><dt>Medição</dt><dd>Faturamento até 31/10/2026</dd></div>
+        </dl>
+        <div class="steps">
+          <div><h4>Pergunta</h4><p>Quais formatos criar para ganhar share onde a concorrência está exposta, e quanto do faturamento deles é venda nova, e não troca com os pacotes que a marca já vendia?</p></div>
+          <div><h4>Método</h4><p>Dados de mercado cruzados com dados internos para achar as lacunas. Depois do lançamento, incremento líquido por cliente: receita do item novo menos a queda nos pacotes da mesma linha, corrigida pela variação de quem não comprou o lançamento.</p></div>
+          <div><h4>Decisão</h4><p>Lançamento de cafés em grão de 500 g e 1 kg e do drip avulso. A medição separou onde houve troca real e quais pedidos grandes ainda precisam ser confirmados como giro.</p></div>
+        </div>
+        <figure class="fig" style="margin-inline:0">
+          <div class="fig-scroll">
+          <svg viewBox="0 0 640 222" role="img" aria-label="Participação de venda nova no faturamento de cada lançamento até outubro de 2026: total 88%, 1 kg de abril 76%, 500 g A 97%, 500 g B 96%, 1 kg de agosto 89%">
+            <rect x="180" y="4" width="10" height="10" fill="var(--accent)"/>
+            <text x="195" y="13">venda nova</text>
+            <rect x="300" y="4" width="10" height="10" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <text x="315" y="13">troca com a mesma linha</text>
+            <text x="0" y="49" class="t-strong">Total dos lançamentos</text>
+            <rect x="180" y="34" width="400" height="22" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <rect x="180" y="34" width="350.8" height="22" fill="var(--accent)"/>
+            <text x="590" y="49" class="t-strong">88%</text>
+            <line x1="0" y1="64" x2="620" y2="64" stroke="var(--line)"/>
+            <text x="0" y="89">1 kg · abril</text>
+            <rect x="180" y="74" width="400" height="22" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <rect x="180" y="74" width="303.2" height="22" fill="var(--accent)"/>
+            <text x="590" y="89" class="t-strong">76%</text>
+            <text x="0" y="125">500 g · agosto (A)</text>
+            <rect x="180" y="110" width="400" height="22" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <rect x="180" y="110" width="389.2" height="22" fill="var(--accent)"/>
+            <text x="590" y="125" class="t-strong">97%</text>
+            <text x="0" y="161">500 g · agosto (B)</text>
+            <rect x="180" y="146" width="400" height="22" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <rect x="180" y="146" width="385.2" height="22" fill="var(--accent)"/>
+            <text x="590" y="161" class="t-strong">96%</text>
+            <text x="0" y="197">1 kg · agosto</text>
+            <rect x="180" y="182" width="400" height="22" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <rect x="180" y="182" width="355.2" height="22" fill="var(--accent)"/>
+            <text x="590" y="197" class="t-strong">89%</text>
+            </svg>
+          </div>
+          <figcaption>Quanto do faturamento de cada lançamento foi venda nova, no cenário central, do início das vendas até 31/10/2026. O restante é a troca estimada com os pacotes antigos da mesma linha.</figcaption>
+        </figure>
+        <div class="result"><b>88% venda nova</b><span>Do faturamento dos lançamentos até outubro, 88% foi receita nova (77% no cenário mais conservador), e 91% veio de setembro e outubro, quando os itens entraram em vários canais.</span></div>
+        <details class="more">
+          <summary>Achados, método e próximos passos</summary>
+          <div class="finding">
+            <span class="label">Achado principal</span>
+            <p>Os <strong>500 g foram quase só venda nova</strong> (96% e 97%). O caso claro de troca foi o 1 kg lançado em abril: até agosto, ele ocupou o lugar do 250 g da mesma linha no food service. Quando entrou nos demais canais, em setembro, a maior parte da venda passou a ser nova.</p>
+          </div>
+          <div class="finding">
+            <span class="label">Como a troca foi medida</span>
+            <p>Para cada cliente que comprou o lançamento, a compra dos pacotes da mesma linha foi comparada com a média dos até 5 meses anteriores, corrigida pela variação dos clientes que não compraram o item novo. A troca tem teto no volume do lançamento, o que tende a superestimá-la. Um segundo cenário, mais conservador, também conta como troca a oscilação dos grandes pedidos de marketplace.</p>
+          </div>
+          <p class="next"><span class="label">Próximos passos</span> Medir a recompra com novembro e dezembro, confirmar com o comercial se os grandes pedidos de setembro e outubro foram abastecimento inicial ou giro, e incluir a margem de cada embalagem para medir o incremento em resultado, não só em receita.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <span class="label">NielsenIQ · 2023–24</span>
+        <span class="org">Atendimento a varejistas</span>
+        <div class="chips"><span class="chip">Discover</span><span class="chip">Sortimento</span><span class="chip">4Ps</span><span class="chip">Correlação</span></div>
+      </aside>
+      <div>
+        <h3>Sortimento e preço: Autosserviço vs. Cash &amp; Carry</h3>
+        <p class="summary">Recomendações de sortimento e preço para varejistas, apresentadas com storytelling de dados.</p>
+        <div class="steps">
+          <div><h4>Pergunta</h4><p>Como cada varejista pode reorganizar itens e fabricantes para performar melhor que o mercado?</p></div>
+          <div><h4>Método</h4><p>Modelo High, Medium e Low conforme a estratégia de cada cliente, comparativo de preço entre canais e validação de hipóteses com correlação.</p></div>
+          <div><h4>Entrega</h4><p>Inclusão de itens faltantes e rebalanceamento de fabricantes, em apresentações com indicadores macroeconômicos e 4Ps.</p></div>
+        </div>
+        <details class="more">
+          <summary>Achado e próximo passo</summary>
+          <div class="finding">
+            <span class="label">Achado principal</span>
+            <p>O <strong>Autosserviço</strong> respondia melhor a um sortimento amplo, enquanto o Cash &amp; Carry funcionava com um mix enxuto. Replicar a mesma lista nos dois canais deixava venda na mesa.</p>
+          </div>
+          <p class="next"><span class="label">Próximo passo</span> Clusterizar as lojas por perfil (tamanho, região, shopper) para definir um sortimento ideal para cada grupo.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <span class="label">Empresa Júnior USP · 2021–22</span>
+        <span class="org">Pesquisa de mercado</span>
+        <div class="chips"><span class="chip">SPSS</span><span class="chip">Clusterização</span><span class="chip">Análise fatorial</span><span class="chip">Regressão logística</span></div>
+      </aside>
+      <div>
+        <h3>Por que os pais escolhem uma escola?</h3>
+        <p class="summary">Segmentação de pais para um colégio, da pesquisa qualitativa à clusterização.</p>
+        <div class="steps">
+          <div><h4>Pergunta</h4><p>Quais perfis de pais existem e quais atributos pesam na decisão de matrícula de cada um?</p></div>
+          <div><h4>Método</h4><p>Pesquisa qualitativa e survey com mais de 300 respostas. ANOVA para descartar perguntas, análise fatorial, regressão logística e clusterização.</p></div>
+          <div><h4>Entrega</h4><p>Três segmentos de pais com seus atributos prioritários, base para a comunicação do colégio.</p></div>
+        </div>
+        <div class="result"><b>3 segmentos</b><span>definidos por desempenho acadêmico, acolhimento e valores, preço e estrutura.</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section id="outros">
+    <div class="sec-head"><h2>Outros projetos</h2></div>
+    <div class="others">
+      <div class="other">
+        <span class="status">Em andamento</span>
+        <h3>Nova linha de cafés de origem</h3>
+        <p>Benchmark de SKUs e embalagens da concorrência no varejo físico e online, e definição de conceito, nomes e cronograma com design, CEO e torrefação.</p>
+        <b>Meta: 2% do segmento</b>
+      </div>
+      <div class="other">
+        <span class="status ok">Confirmado</span>
+        <h3>Catálogo automatizado em Python</h3>
+        <p>Script com pandas que gera todas as descrições de produto a partir da planilha de cadastro e padroniza os canais digitais.</p>
+        <b>Dias → minutos</b>
+      </div>
+      <div class="other">
+        <span class="status ok">Confirmado</span>
+        <h3>Mapa de varejo no Tableau</h3>
+        <p>Comparação com a concorrência e rastreio de regiões e varejistas com potencial de cadastro de itens.</p>
+        <b>Top 3 em grãos</b>
+      </div>
+      <div class="other">
+        <span class="status">Em uso</span>
+        <h3>Skill de IA para análise de bases NielsenIQ</h3>
+        <p>Skill no Claude que guarda o meu padrão de análise de dados da NielsenIQ. Cada análise já sai no formato que defini, com bem menos ajuste de prompt, o que acelera a construção e me ajuda a entender rápido uma base nova.</p>
+        <b>Análise padronizada</b>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilidades">
+    <div class="sec-head"><h2>Habilidades</h2></div>
+    <div class="skills">
+      <div class="skill"><h3>Dados e visualização</h3><ul>
+        <li>Excel <span class="lvl">avançado</span></li>
+        <li>Power BI <span class="lvl">intermediário</span></li>
+        <li>Tableau · Discover <span class="lvl">uso profissional</span></li>
+        <li>NielsenIQ · Scanntech <span class="lvl">uso diário</span></li>
+      </ul></div>
+      <div class="skill"><h3>Programação e IA</h3><ul>
+        <li>Python (pandas) <span class="lvl">intermediário</span></li>
+        <li>SQL <span class="lvl">consultas, joins, agregações</span></li>
+        <li>IA generativa (Claude) <span class="lvl">dashboards, materiais e skills</span></li>
+      </ul></div>
+      <div class="skill"><h3>Estatística</h3><ul>
+        <li>Correlação · Regressão <span class="lvl">SPSS · Python</span></li>
+        <li>Clusterização · Análise fatorial <span class="lvl">SPSS</span></li>
+        <li>ANOVA <span class="lvl">SPSS</span></li>
+      </ul></div>
+      <div class="skill"><h3>Negócio</h3><ul>
+        <li>Market share · Distribuição · Giro <span class="lvl">varejo</span></li>
+        <li>Pricing · Sortimento <span class="lvl">varejo</span></li>
+        <li>Storytelling para diretoria <span class="lvl">apresentações</span></li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section id="trajetoria">
+    <div class="sec-head"><h2>Trajetória</h2></div>
+    <div class="tl">
+      <div class="tl-row"><span class="when">03/2025 – atual</span><div><b>Analista de Produtos e Mercado</b> · Orfeu Cafés Especiais<p>Estudos estratégicos para a diretoria, market share, preço, lançamentos, pesquisa de produto e automação.</p></div></div>
+      <div class="tl-row"><span class="when">01/2023 – 12/2024</span><div><b>Estagiário de Customer Success e Analytics</b> · NielsenIQ<p>Sortimento, estratégia de preço e storytelling de dados para varejistas.</p></div></div>
+      <div class="tl-row"><span class="when">2021 – 2022</span><div><b>Analista de Projetos e Coordenador Jurídico-Financeiro</b> · Empresa Júnior Marketing USP<p>Pesquisa de mercado, estratégias de marca para pequenos empreendedores e coordenação da equipe de projetos.</p></div></div>
+      <div class="tl-row"><span class="when">2021 – 2024</span><div><b>Bacharelado em Marketing</b> · Universidade de São Paulo</div></div>
+    </div>
+  </section>
+
+  <div class="contact" id="contato">
+    <div>
+      <h2>Vamos conversar sobre dados e marketing?</h2>
+      <p>Aberto a vagas de Marketing Analytics, Inteligência de Mercado, Category Management e Pricing.</p>
+    </div>
+    <div class="c-list">
+      <div class="c-item"><span>diegonicodemo2@gmail.com</span><button type="button" id="b-mail-pt" data-copy="diegonicodemo2@gmail.com">Copiar</button></div>
+      <div class="c-item"><span><a href="https://www.linkedin.com/in/diego-catalan/" target="_blank" rel="noopener">linkedin.com/in/diego-catalan</a></span></div>
+      <div class="c-item"><span><a class="cv" href="curriculo-diego-catalan.pdf" target="_blank" rel="noopener">Currículo em PDF ↗</a></span></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap" data-lang="en" lang="en" hidden>
+  <header class="top">
+    <span class="label">Diego Nicodemo Catalan · São Paulo, Brazil</span>
+    <div class="top-r">
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#cases">Cases</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" class="lang" id="lang-to-pt" data-set-lang="pt" aria-label="Mudar para português">PT <span>/ EN</span></button>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div>
+      <p class="eyebrow">Marketing Analytics · Market Intelligence · Category &amp; Pricing</p>
+      <h1>I turn market data into <span>business decisions</span>.</h1>
+      <p class="lead">Marketing graduate from the <strong>University of São Paulo</strong>. I use retail data (<strong>NielsenIQ</strong> and <strong>Scanntech</strong>), statistics, Python and AI to answer questions about pricing, distribution, assortment and product launches, and I present the answers to senior leadership.</p>
+      <div class="tags">
+        <span class="tag">Market share</span><span class="tag">Weighted distribution</span><span class="tag">Pricing</span><span class="tag">Assortment</span><span class="tag">Market research</span><span class="tag">Applied AI</span>
+      </div>
+      <a class="cv-link" href="resume-diego-catalan.pdf" target="_blank" rel="noopener">Resume (PDF) ↗</a>
+    </div>
+    <div class="shelf" aria-label="Summary">
+      <span class="label">At a glance</span>
+      <dl>
+        <div><dt>Now</dt><dd>Products &amp; Market Analyst · Orfeu Cafés Especiais</dd></div>
+        <div><dt>Before</dt><dd>Customer Success &amp; Analytics · NielsenIQ</dd></div>
+        <div><dt>Stack</dt><dd>Excel · Power BI · Tableau · Python · SQL · SPSS · Claude (AI)</dd></div>
+        <div><dt>Languages</dt><dd>Portuguese · Advanced English</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="kpis" role="list">
+    <div class="kpi" role="listitem"><b>+62%</b><span>of revenue in growth opportunity sized for the board in premium coffee</span><small>ORFEU · 2026 STUDY · ESTIMATED</small></div>
+    <div class="kpi" role="listitem"><b>5 h → 10 min</b><span>per round to consolidate tasting results, with an AI-built dashboard</span><small>ORFEU · 2026 · CONFIRMED</small></div>
+    <div class="kpi" role="listitem"><b>Top 3</b><span>Orfeu's rank in whole-bean coffee in Brazilian modern retail</span><small>ORFEU · 2025–26</small></div>
+  </div>
+
+  <section id="about">
+    <div class="sec-head"><h2>About me</h2></div>
+    <div class="about">
+      <p>I started in marketing and moved into data through retail. At NielsenIQ, I served retailers and turned market databases into assortment and pricing recommendations. At Orfeu, I connect the data with the people who decide: the board, trade marketing, sales, baristas and the roastery. I enjoy problems where the analysis has to become a decision, and adapting the message to each audience.</p>
+      <ul>
+        <li><b>Data storytelling</b>Rebuilt a 70-slide study into 20 slides for the board, with a detailed version for the sales team.</li>
+        <li><b>Cross-functional work</b>Projects run with the CEO, the trade director, design, baristas and the roastery.</li>
+        <li><b>AI in daily work</b>Dashboards and materials built with generative AI to gain time and scale.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="sec-head">
+      <h2>Case studies</h2>
+      <p>Business question, method and what changed. Orfeu figures are shown as percentages, and screens are illustrations with fictitious data, for confidentiality.</p>
+    </div>
+
+    <article class="case">
+      <aside>
+        <span class="label">Orfeu · 2026</span>
+        <span class="org">Study for the board</span>
+        <span class="status est">Estimated</span>
+        <div class="chips"><span class="chip">NielsenIQ</span><span class="chip">Weighted distribution</span><span class="chip">Rate of sale</span><span class="chip">Pricing</span><span class="chip">Claude (AI)</span></div>
+      </aside>
+      <div>
+        <h3>Where should the brand grow in premium coffee?</h3>
+        <p class="summary">A half-year study that sized the brand's potential by segment and region and set where trade marketing should focus.</p>
+        <dl class="facts">
+          <div><dt>My role</dt><dd>Sole author, from data preparation to conclusions</dd></div>
+          <div><dt>Duration</dt><dd>2 to 3 months</dd></div>
+          <div><dt>Audience</dt><dd>Board and trade director</dd></div>
+        </dl>
+        <div class="steps">
+          <div><h4>Question</h4><p>Why is the brand growing in revenue but losing volume, and which regions and segments hold the most potential?</p></div>
+          <div><h4>Method</h4><p>Category split into ground, whole bean and capsules. The share of each segment's best region was replicated in the others, capped by the brand's weighted distribution (WD). I also measured the cost of the drop in rate of sale.</p></div>
+          <div><h4>Decision</h4><p>With the trade director, we separated where impact comes from trade marketing (high-WD regions) and where it depends on sales planning (low-WD regions). The board also approved a new pricing study, not yet started.</p></div>
+        </div>
+        <figure class="fig" style="margin-inline:0">
+          <div class="fig-scroll">
+          <svg viewBox="0 0 640 270" role="img" aria-label="Opportunity as an index, with the period revenue equal to 100: phase 1 adds 18, phase 2 adds 44, total potential 162, and rate-of-sale recovery adds 13 more on its own">
+            <line x1="40" y1="220" x2="620" y2="220" stroke="var(--line)" stroke-width="1"/>
+            <rect x="60" y="114.4" width="80" height="105.6" fill="var(--ink)" fill-opacity="0.16"/>
+            <rect x="176" y="95.4" width="80" height="19" fill="var(--accent)" fill-opacity="0.6"/>
+            <rect x="292" y="49" width="80" height="46.4" fill="var(--accent)"/>
+            <rect x="408" y="49" width="80" height="171" fill="var(--ink)" fill-opacity="0.34"/>
+            <rect x="524" y="35.3" width="80" height="13.7" fill="var(--amber)"/>
+            <line x1="140" y1="114.4" x2="176" y2="114.4" stroke="var(--muted)" stroke-dasharray="3 3"/>
+            <line x1="256" y1="95.4" x2="292" y2="95.4" stroke="var(--muted)" stroke-dasharray="3 3"/>
+            <line x1="372" y1="49" x2="408" y2="49" stroke="var(--muted)" stroke-dasharray="3 3"/>
+            <line x1="488" y1="49" x2="524" y2="49" stroke="var(--muted)" stroke-dasharray="3 3"/>
+            <text x="100" y="107" text-anchor="middle" class="t-strong">100</text>
+            <text x="216" y="88" text-anchor="middle" class="t-strong">+18</text>
+            <text x="332" y="42" text-anchor="middle" class="t-strong">+44</text>
+            <text x="448" y="42" text-anchor="middle" class="t-strong">162</text>
+            <text x="564" y="28" text-anchor="middle" style="fill:var(--amber);font-weight:500">+13</text>
+            <text text-anchor="middle"><tspan x="100" y="240">Base</tspan><tspan x="100" y="256">period</tspan></text>
+            <text text-anchor="middle"><tspan x="216" y="240">Phase 1</tspan><tspan x="216" y="256">high WD</tspan></text>
+            <text text-anchor="middle"><tspan x="332" y="240">Phase 2</tspan><tspan x="332" y="256">low WD</tspan></text>
+            <text text-anchor="middle"><tspan x="448" y="240">Potential</tspan><tspan x="448" y="256">share + WD</tspan></text>
+            <text text-anchor="middle"><tspan x="564" y="240">Rate of sale</tspan><tspan x="564" y="256">separate</tspan></text>
+          </svg>
+          </div>
+          <figcaption>Opportunity as an index (Jan–Sep 2026 revenue = 100). Phase 1: regions where the brand already has good distribution, through trade marketing and in-store execution. Phase 2: low-distribution regions, through sales investment. Estimates.</figcaption>
+        </figure>
+        <div class="result"><b>+62% · +13%</b><span>Estimated potential over the period's revenue from share and distribution, plus recovery of the average rate of sale.</span></div>
+        <figure class="mock" style="margin-inline:0">
+          <div class="mock-bar"><span class="dots"><i></i><i></i><i></i></span><span>premium coffee study · board version</span><span class="mock-tag">Illustration · fictitious data</span></div>
+          <div class="slide">
+            <h5>Where to grow: opportunity by area and segment</h5>
+            <p class="sub">Phase set by the brand's weighted distribution (WD) in each area.</p>
+            <div class="slide-grid">
+              <div>
+                <div class="scroll"><table class="matrix"><thead><tr><th></th><th scope="col">Ground</th><th scope="col">Whole bean</th><th scope="col">Capsules</th></tr></thead><tbody><tr><th class="row" scope="row">Area 1</th><td class="f1">Phase 1</td><td class="f1">Phase 1</td><td class="f2">Phase 2</td></tr><tr><th class="row" scope="row">Area 2</th><td class="f1">Phase 1</td><td class="f2">Phase 2</td><td class="f0">—</td></tr><tr><th class="row" scope="row">Area 3</th><td class="f2">Phase 2</td><td class="f1">Phase 1</td><td class="f2">Phase 2</td></tr><tr><th class="row" scope="row">Area 4</th><td class="f2">Phase 2</td><td class="f2">Phase 2</td><td class="f0">—</td></tr><tr><th class="row" scope="row">Area 5</th><td class="f1">Phase 1</td><td class="f0">—</td><td class="f2">Phase 2</td></tr><tr><th class="row" scope="row">Area 6</th><td class="f0">—</td><td class="f2">Phase 2</td><td class="f2">Phase 2</td></tr></tbody></table></div>
+                <div class="legend"><span><i class="f1"></i>Phase 1 · high WD: trade and in-store</span><span><i class="f2"></i>Phase 2 · low WD: sales investment</span><span><i class="f0" style="box-shadow:inset 0 0 0 1px var(--line)"></i>Maintain</span></div>
+              </div>
+              <ul class="takeaways"><li><b>Phase 1</b>Trade marketing, in-store materials and merchandising where the brand is already present.</li><li><b>Phase 2</b>Sales planning: distribution gains through the sales team and new listings.</li><li><b>Price</b>New pricing study approved to recover volume without losing margin, not yet started.</li></ul>
+            </div>
+            <div class="slide-foot"><span>Slide 6 of 20</span><span>Board version</span></div>
+          </div>
+        </figure>
+        <p class="mock-cap">Recreation of a slide from the study, with fictitious areas and allocation. The reasoning (phase set by each area's distribution) is the real one.</p>
+        <details class="more">
+          <summary>Finding and lesson</summary>
+          <div class="finding">
+            <span class="label">Key finding</span>
+            <p>From January to September 2026 the premium market grew about 30% in revenue. The brand kept pace, but <strong>mostly through price increases</strong>: unit volume grew below the market, and entering new stores raised distribution while pulling down the average rate of sale.</p>
+          </div>
+          <div class="learn">
+            <span class="label">Lesson learned</span>
+            <p>The first version had 70 to 80 slides and took almost 2 hours to present, and the CEO asked for a rework. With help from AI, I rebuilt it as 20 strategic slides for the board and kept a detailed version for the sales team. I learned to match the depth of the information to each audience.</p>
+          </div>
+        </details>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <span class="label">Orfeu · 2026</span>
+        <span class="org">Product research</span>
+        <span class="status ok">Confirmed</span>
+        <div class="chips"><span class="chip">Excel</span><span class="chip">Claude (AI)</span><span class="chip">Dashboard</span><span class="chip">Research</span></div>
+      </aside>
+      <div>
+        <h3>Comparative tasting with an AI-built dashboard</h3>
+        <p class="summary">A program with the barista team to measure, in numbers, how the brand's coffees perform against competitors.</p>
+        <dl class="facts">
+          <div><dt>My role</dt><dd>Designed the evaluation and built the dashboard</dd></div>
+          <div><dt>Scale</dt><dd>4 rounds · 5 to 7 tasters each</dd></div>
+          <div><dt>Since</dt><dd>September 2026</dd></div>
+        </dl>
+        <div class="steps">
+          <div><h4>Problem</h4><p>Evaluations were written by hand or in Excel, and turning each round into a presentation took about 5 hours.</p></div>
+          <div><h4>Solution</h4><p>Rounds of 6 coffees (brand and competitors) and a dashboard built with AI: each taster scores through a link, with notes and photos, and the dashboard compares the coffees and writes the day's summary.</p></div>
+          <div><h4>Decision</h4><p>Two product adjustments: a coarser grind, already being rolled out, and a lighter roast, under review with the roastery.</p></div>
+        </div>
+        <div class="result"><b>5 h → 10 min</b><span>per round to consolidate and present. Across 4 rounds, about 19 hours saved and 2 product adjustments identified.</span></div>
+        <figure class="mock" style="margin-inline:0">
+          <div class="mock-bar"><span class="dots"><i></i><i></i><i></i></span><span>tasting · round 4</span><span class="mock-tag">Illustration · fictitious data</span></div>
+          <div class="mock-body">
+            <div>
+              <h5>Average scores by attribute (0–10)</h5>
+              <div class="scroll"><table class="heat"><thead><tr><th></th><th scope="col">Aroma</th><th scope="col">Acidity</th><th scope="col">Body</th><th scope="col">Sweet.</th><th scope="col">Finish</th><th scope="col">Avg.</th></tr></thead><tbody><tr><th class="row" scope="row">Coffee A<small>brand</small></th><td class="hi" style="--p:74%">8.4</td><td class="hi" style="--p:55%">7.9</td><td class="hi" style="--p:63%">8.1</td><td class="hi" style="--p:82%">8.6</td><td class="hi" style="--p:59%">8.0</td><td class="avg">8.2</td></tr><tr><th class="row" scope="row">Coffee B<small>competitor</small></th><td class="hi" style="--p:59%">8.0</td><td class="hi" style="--p:70%">8.3</td><td style="--p:43%">7.6</td><td class="hi" style="--p:55%">7.9</td><td style="--p:51%">7.8</td><td class="avg">7.9</td></tr><tr><th class="row" scope="row">Coffee C<small>brand</small></th><td style="--p:43%">7.6</td><td style="--p:27%">7.2</td><td class="hi" style="--p:70%">8.3</td><td style="--p:51%">7.8</td><td class="flag" style="--p:16%">6.9</td><td class="avg">7.6</td></tr><tr><th class="row" scope="row">Coffee D<small>competitor</small></th><td class="hi" style="--p:55%">7.9</td><td style="--p:35%">7.4</td><td style="--p:47%">7.7</td><td style="--p:39%">7.5</td><td style="--p:43%">7.6</td><td class="avg">7.6</td></tr><tr><th class="row" scope="row">Coffee E<small>competitor</small></th><td style="--p:23%">7.1</td><td style="--p:43%">7.6</td><td style="--p:12%">6.8</td><td style="--p:20%">7.0</td><td style="--p:27%">7.2</td><td class="avg">7.1</td></tr><tr><th class="row" scope="row">Coffee F<small>brand</small></th><td style="--p:35%">7.4</td><td style="--p:12%">6.8</td><td style="--p:39%">7.5</td><td style="--p:31%">7.3</td><td style="--p:23%">7.1</td><td class="avg">7.2</td></tr></tbody></table></div>
+            </div>
+            <div>
+              <h5>Round ranking</h5>
+              <div class="rank"><div class="brand"><span>Coffee A</span><span class="bar"><b style="width:73%"></b></span><span>8.2</span></div><div class=""><span>Coffee B</span><span class="bar"><b style="width:63%"></b></span><span>7.9</span></div><div class=""><span>Coffee D</span><span class="bar"><b style="width:53%"></b></span><span>7.6</span></div><div class="brand"><span>Coffee C</span><span class="bar"><b style="width:53%"></b></span><span>7.6</span></div><div class="brand"><span>Coffee F</span><span class="bar"><b style="width:40%"></b></span><span>7.2</span></div><div class=""><span>Coffee E</span><span class="bar"><b style="width:37%"></b></span><span>7.1</span></div></div>
+              <div class="legend"><span><i style="background:var(--accent)"></i>Brand</span><span><i style="background:var(--muted);opacity:.55"></i>Competitors</span></div>
+              <div class="note"><b>Daily summary</b>Coffee C: finish below the rest of the round despite good body. Suggestion: review the roast profile.</div>
+            </div>
+          </div>
+        </figure>
+        <p class="mock-cap">Recreation of the dashboard with fictitious coffees and scores. The structure (attributes, ranking and automatic summary) matches the real tool.</p>
+        <details class="more">
+          <summary>Lesson learned</summary>
+          <div class="learn">
+            <span class="label">Lesson learned</span>
+            <p>Because I already knew the logic in Excel and knew what I wanted to see, I could translate each piece of information for the AI and end up with a tool people actually use. If I started again, I would first agree with the team on exactly what to measure. Scope changes along the way caused rework.</p>
+          </div>
+        </details>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <span class="label">Orfeu · 2025</span>
+        <span class="org">Market share and pricing</span>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Tableau</span><span class="chip">Correlation</span><span class="chip">Price index</span><span class="chip">Scanntech</span></div>
+      </aside>
+      <div>
+        <h3>What drives market share in whole-bean coffee?</h3>
+        <p class="summary">SKU-level analysis of share drivers and price repositioning by price-index tiers.</p>
+        <dl class="facts">
+          <div><dt>My role</dt><dd>Sole author, reviewed with my managers</dd></div>
+          <div><dt>Periods</dt><dd>Year to date and monthly or quarterly</dd></div>
+          <div><dt>Detail</dt><dd>Brand and SKU, for Orfeu and competitors</dd></div>
+        </dl>
+        <div class="steps">
+          <div><h4>Question</h4><p>Among price, distribution, assortment and rate of sale, which variable best explains share, and which region should we grow in?</p></div>
+          <div><h4>Method</h4><p>Scanntech and NielsenIQ data broken down by brand and SKU. Year to date shows the trend, and the monthly or quarterly cut shows the current picture. Correlation of each variable with share, and price tiers by index (Low &lt;90, Mid 90–110, High &gt;110).</p></div>
+          <div><h4>Decision</h4><p>Assortment expansion in the region with the most potential: the sales team started listing the 250 g whole-bean pack in stores that did not carry it. For the most expensive items, an index cap of 120, agreed with sales.</p></div>
+        </div>
+        <figure class="fig" style="margin-inline:0">
+          <div class="fig-scroll">
+          <svg viewBox="0 0 640 130" role="img" aria-label="Price index scale: Low below 90, Mid from 90 to 110, High above 110, market average at 100 and adjustment cap at 120">
+            <rect x="20" y="40" width="225" height="34" fill="var(--accent-soft)"/>
+            <rect x="245" y="40" width="150" height="34" fill="var(--line)"/>
+            <rect x="395" y="40" width="75" height="34" fill="var(--amber-soft)"/>
+            <rect x="470" y="40" width="150" height="34" fill="var(--amber)" fill-opacity="0.28"/>
+            <text x="132" y="62" text-anchor="middle" class="t-strong">LOW</text>
+            <text x="283" y="62" text-anchor="middle" class="t-strong">MID</text>
+            <text x="432" y="62" text-anchor="middle" class="t-strong">HIGH</text>
+            <text x="545" y="62" text-anchor="middle" class="t-strong">above cap</text>
+            <line x1="320" y1="30" x2="320" y2="84" stroke="var(--ink)" stroke-width="1.5"/>
+            <text x="320" y="22" text-anchor="middle">market average = 100</text>
+            <line x1="470" y1="30" x2="470" y2="84" stroke="var(--amber)" stroke-width="2" stroke-dasharray="4 3"/>
+            <text x="476" y="22" style="fill:var(--amber)">adjustment cap = 120</text>
+            <text x="20" y="104">index →</text>
+            <text x="245" y="104" text-anchor="middle">90</text>
+            <text x="320" y="104" text-anchor="middle">100</text>
+            <text x="395" y="104" text-anchor="middle">110</text>
+            <text x="470" y="104" text-anchor="middle">120</text>
+          </svg>
+          </div>
+          <figcaption>Price index tiers used in the analysis, to scale. Items "above cap" were repriced.</figcaption>
+        </figure>
+        <div class="result"><b>Sizable opportunity</b><span>The estimated monthly opportunity in the priority region was large relative to the brand's revenue there, and the assortment expansion is under way.</span></div>
+        <details class="more">
+          <summary>Finding and next step</summary>
+          <div class="finding">
+            <span class="label">Key finding</span>
+            <p><strong>Numeric distribution</strong> had the strongest correlation with share, ahead of price, assortment and rate of sale. In this category, being on the shelf mattered more than the price charged. Breaking it down by SKU also shows what averages hide: in the 1 kg pack, for example, only the regular blend was selling.</p>
+          </div>
+          <p class="next"><span class="label">Next step</span> Correlation shows association, not cause. The 250 g rollout creates a natural test: compare share in stores that received the item with similar stores that have not yet.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <span class="label">Orfeu · 2026</span>
+        <span class="org">Product portfolio</span>
+        <span class="status ok">Measured · preliminary</span>
+        <div class="chips"><span class="chip">Scanntech</span><span class="chip">NielsenIQ</span><span class="chip">Invoice data</span><span class="chip">Cannibalization</span></div>
+      </aside>
+      <div>
+        <h3>Product launches guided by market data</h3>
+        <p class="summary">New pack formats based on gaps in pack size and product type among competitors, and a measurement of how much of their revenue was truly new.</p>
+        <dl class="facts">
+          <div><dt>Launched</dt><dd>4 whole-bean coffees in 500 g and 1 kg, plus single drip bags</dd></div>
+          <div><dt>Sales start</dt><dd>April and late August 2026</dd></div>
+          <div><dt>Measured</dt><dd>Revenue through Oct 31, 2026</dd></div>
+        </dl>
+        <div class="steps">
+          <div><h4>Question</h4><p>Which formats should we create to win share where competitors are exposed, and how much of their revenue is new, rather than shifted from packs the brand already sold?</p></div>
+          <div><h4>Method</h4><p>Market data combined with internal data to find the gaps. After launch, net lift per customer: new-item revenue minus the drop in packs of the same line, adjusted by the trend of customers who did not buy the launch.</p></div>
+          <div><h4>Decision</h4><p>Launched 500 g and 1 kg whole-bean coffees and single drip bags. The measurement showed where real cannibalization happened and which large orders still need to be confirmed as ongoing sales.</p></div>
+        </div>
+        <figure class="fig" style="margin-inline:0">
+          <div class="fig-scroll">
+          <svg viewBox="0 0 640 222" role="img" aria-label="Share of new sales in each launch revenue through October 2026: total 88%, April 1 kg 76%, 500 g A 97%, 500 g B 96%, August 1 kg 89%">
+            <rect x="180" y="4" width="10" height="10" fill="var(--accent)"/>
+            <text x="195" y="13">new sales</text>
+            <rect x="300" y="4" width="10" height="10" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <text x="315" y="13">shifted from same line</text>
+            <text x="0" y="49" class="t-strong">All launches</text>
+            <rect x="180" y="34" width="400" height="22" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <rect x="180" y="34" width="350.8" height="22" fill="var(--accent)"/>
+            <text x="590" y="49" class="t-strong">88%</text>
+            <line x1="0" y1="64" x2="620" y2="64" stroke="var(--line)"/>
+            <text x="0" y="89">1 kg · April</text>
+            <rect x="180" y="74" width="400" height="22" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <rect x="180" y="74" width="303.2" height="22" fill="var(--accent)"/>
+            <text x="590" y="89" class="t-strong">76%</text>
+            <text x="0" y="125">500 g · August (A)</text>
+            <rect x="180" y="110" width="400" height="22" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <rect x="180" y="110" width="389.2" height="22" fill="var(--accent)"/>
+            <text x="590" y="125" class="t-strong">97%</text>
+            <text x="0" y="161">500 g · August (B)</text>
+            <rect x="180" y="146" width="400" height="22" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <rect x="180" y="146" width="385.2" height="22" fill="var(--accent)"/>
+            <text x="590" y="161" class="t-strong">96%</text>
+            <text x="0" y="197">1 kg · August</text>
+            <rect x="180" y="182" width="400" height="22" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1"/>
+            <rect x="180" y="182" width="355.2" height="22" fill="var(--accent)"/>
+            <text x="590" y="197" class="t-strong">89%</text>
+            </svg>
+          </div>
+          <figcaption>Share of each launch's revenue that was new sales, central scenario, from sales start to Oct 31, 2026. The rest is the estimated shift from older packs of the same line.</figcaption>
+        </figure>
+        <div class="result"><b>88% new sales</b><span>Of the launches' revenue through October, 88% was new (77% in the most conservative scenario), and 91% came in September and October, once the items reached several channels.</span></div>
+        <details class="more">
+          <summary>Findings, method and next steps</summary>
+          <div class="finding">
+            <span class="label">Key finding</span>
+            <p>The <strong>500 g packs were almost entirely new sales</strong> (96% and 97%). The clear case of cannibalization was the 1 kg launched in April: until August it replaced the 250 g of the same line in food service. Once it reached other channels in September, most of its sales became new.</p>
+          </div>
+          <div class="finding">
+            <span class="label">How cannibalization was measured</span>
+            <p>For each customer who bought the launch, purchases of same-line packs were compared with their average over up to 5 prior months, adjusted by the trend of customers who did not buy the new item. The shift is capped at the launch volume, which tends to overstate it. A second, more conservative scenario also counts swings in large marketplace orders as cannibalization.</p>
+          </div>
+          <p class="next"><span class="label">Next steps</span> Measure repeat purchases with November and December, confirm with sales whether the large September and October orders were initial stocking or ongoing sales, and add each pack's margin to measure the lift in profit, not just revenue.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <span class="label">NielsenIQ · 2023–24</span>
+        <span class="org">Retail clients</span>
+        <div class="chips"><span class="chip">Discover</span><span class="chip">Assortment</span><span class="chip">4Ps</span><span class="chip">Correlation</span></div>
+      </aside>
+      <div>
+        <h3>Assortment and pricing: self-service vs. cash &amp; carry</h3>
+        <p class="summary">Assortment and pricing recommendations for retailers, presented through data storytelling.</p>
+        <div class="steps">
+          <div><h4>Question</h4><p>How can each retailer reorganize items and manufacturers to outperform the market?</p></div>
+          <div><h4>Method</h4><p>High, Medium and Low model by each client's strategy, price comparison across channels and hypothesis testing with correlation.</p></div>
+          <div><h4>Delivery</h4><p>Adding missing items and rebalancing manufacturers, in presentations with macroeconomic indicators and the 4Ps.</p></div>
+        </div>
+        <details class="more">
+          <summary>Finding and next step</summary>
+          <div class="finding">
+            <span class="label">Key finding</span>
+            <p><strong>Self-service</strong> stores responded better to a broad assortment, while cash &amp; carry worked with a lean mix. Using the same item list in both channels left sales on the table.</p>
+          </div>
+          <p class="next"><span class="label">Next step</span> Cluster stores by profile (size, region, shopper) to set an ideal assortment for each group.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <span class="label">Junior Enterprise USP · 2021–22</span>
+        <span class="org">Market research</span>
+        <div class="chips"><span class="chip">SPSS</span><span class="chip">Clustering</span><span class="chip">Factor analysis</span><span class="chip">Logistic regression</span></div>
+      </aside>
+      <div>
+        <h3>Why do parents choose a school?</h3>
+        <p class="summary">Parent segmentation for a private school, from qualitative research to clustering.</p>
+        <div class="steps">
+          <div><h4>Question</h4><p>Which parent profiles exist, and which attributes weigh on each one's enrollment decision?</p></div>
+          <div><h4>Method</h4><p>Qualitative research and a survey with 300+ responses. ANOVA to drop weak questions, factor analysis, logistic regression and clustering.</p></div>
+          <div><h4>Delivery</h4><p>Three parent segments with their priority attributes, as the basis for the school's communication.</p></div>
+        </div>
+        <div class="result"><b>3 segments</b><span>defined by academic performance, care and values, price, and facilities.</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section id="more-projects">
+    <div class="sec-head"><h2>Other projects</h2></div>
+    <div class="others">
+      <div class="other">
+        <span class="status">In progress</span>
+        <h3>New single-origin coffee line</h3>
+        <p>Benchmark of competitor SKUs and packaging in physical and online retail, and concept, naming and timeline decisions with design, the CEO and the roastery.</p>
+        <b>Goal: 2% of the segment</b>
+      </div>
+      <div class="other">
+        <span class="status ok">Confirmed</span>
+        <h3>Catalog automated in Python</h3>
+        <p>A pandas script that writes every product description from the product master spreadsheet and standardizes the digital channels.</p>
+        <b>Days → minutes</b>
+      </div>
+      <div class="other">
+        <span class="status ok">Confirmed</span>
+        <h3>Retail map in Tableau</h3>
+        <p>Benchmarking against competitors and finding regions and retailers with potential for new listings.</p>
+        <b>Top 3 in whole bean</b>
+      </div>
+      <div class="other">
+        <span class="status">In use</span>
+        <h3>AI skill for NielsenIQ data analysis</h3>
+        <p>A Claude skill that stores my standard for analyzing NielsenIQ data. Each analysis comes out in the format I defined with far less prompt tweaking, which speeds up the work and helps me understand a new dataset quickly.</p>
+        <b>Standardized analysis</b>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head"><h2>Skills</h2></div>
+    <div class="skills">
+      <div class="skill"><h3>Data and visualization</h3><ul>
+        <li>Excel <span class="lvl">advanced</span></li>
+        <li>Power BI <span class="lvl">intermediate</span></li>
+        <li>Tableau · Discover <span class="lvl">professional use</span></li>
+        <li>NielsenIQ · Scanntech <span class="lvl">daily use</span></li>
+      </ul></div>
+      <div class="skill"><h3>Programming and AI</h3><ul>
+        <li>Python (pandas) <span class="lvl">intermediate</span></li>
+        <li>SQL <span class="lvl">queries, joins, aggregations</span></li>
+        <li>Generative AI (Claude) <span class="lvl">dashboards, materials and skills</span></li>
+      </ul></div>
+      <div class="skill"><h3>Statistics</h3><ul>
+        <li>Correlation · Regression <span class="lvl">SPSS · Python</span></li>
+        <li>Clustering · Factor analysis <span class="lvl">SPSS</span></li>
+        <li>ANOVA <span class="lvl">SPSS</span></li>
+      </ul></div>
+      <div class="skill"><h3>Business</h3><ul>
+        <li>Market share · Distribution · Rate of sale <span class="lvl">retail</span></li>
+        <li>Pricing · Assortment <span class="lvl">retail</span></li>
+        <li>Storytelling for leadership <span class="lvl">presentations</span></li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="sec-head"><h2>Experience</h2></div>
+    <div class="tl">
+      <div class="tl-row"><span class="when">03/2025 – present</span><div><b>Products &amp; Market Analyst</b> · Orfeu Cafés Especiais<p>Strategic studies for the board, market share, pricing, launches, product research and automation.</p></div></div>
+      <div class="tl-row"><span class="when">01/2023 – 12/2024</span><div><b>Customer Success &amp; Analytics Intern</b> · NielsenIQ<p>Assortment, pricing strategy and data storytelling for retailers.</p></div></div>
+      <div class="tl-row"><span class="when">2021 – 2022</span><div><b>Project Analyst and Legal-Financial Coordinator</b> · Marketing Junior Enterprise, USP<p>Market research, brand strategy for small businesses and coordination of the project team.</p></div></div>
+      <div class="tl-row"><span class="when">2021 – 2024</span><div><b>Bachelor's in Marketing</b> · University of São Paulo</div></div>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <div>
+      <h2>Let's talk about data and marketing.</h2>
+      <p>Open to roles in Marketing Analytics, Market Intelligence, Category Management and Pricing.</p>
+    </div>
+    <div class="c-list">
+      <div class="c-item"><span>diegonicodemo2@gmail.com</span><button type="button" id="b-mail-en" data-copy="diegonicodemo2@gmail.com" data-done="Copied" data-sel="Selected">Copy</button></div>
+      <div class="c-item"><span><a href="https://www.linkedin.com/in/diego-catalan/" target="_blank" rel="noopener">linkedin.com/in/diego-catalan</a></span></div>
+      <div class="c-item"><span><a class="cv" href="resume-diego-catalan.pdf" target="_blank" rel="noopener">Resume (PDF) ↗</a></span></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var blocks=document.querySelectorAll('[data-lang]');
+  function setLang(l, push){
+    blocks.forEach(function(b){ b.hidden = b.getAttribute('data-lang')!==l; });
+    document.documentElement.lang = l==='en' ? 'en' : 'pt-BR';
+    try{ localStorage.setItem('lang', l); }catch(e){}
+    if(push){ try{ history.replaceState(null,'', l==='en' ? '#en' : '#pt'); }catch(e){} window.scrollTo(0,0); }
+  }
+  document.querySelectorAll('[data-set-lang]').forEach(function(btn){
+    btn.addEventListener('click', function(){ setLang(btn.getAttribute('data-set-lang'), true); });
+  });
+  function fromHash(){ var h=location.hash.replace('#',''); return (h==='en'||h==='pt') ? h : null; }
+  var start = fromHash();
+  if(!start){ try{ start = localStorage.getItem('lang'); }catch(e){} }
+  setLang(start==='en' ? 'en' : 'pt', false);
+  window.addEventListener('hashchange', function(){ var h=fromHash(); if(h) setLang(h,false); });
+  document.querySelectorAll('button[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var v=b.getAttribute('data-copy'), old=b.textContent;
+      var ok=b.getAttribute('data-done')||'Copiado', sel=b.getAttribute('data-sel')||'Selecionado';
+      function done(t){b.textContent=t;setTimeout(function(){b.textContent=old},1600)}
+      function fallback(){var s=b.previousElementSibling,r=document.createRange();r.selectNodeContents(s);var g=getSelection();g.removeAllRanges();g.addRange(r);done(sel)}
+      try{navigator.clipboard.writeText(v).then(function(){done(ok)},fallback)}catch(e){fallback()}
+    });
+  });
+})();
+</script>
+</body>
+</html>
